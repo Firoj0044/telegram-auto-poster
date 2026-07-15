@@ -2,12 +2,13 @@
 # Telegram Auto Poster Config
 # ================================
 
-# Telegram Bot Token — @BotFather থেকে নাও
-BOT_TOKEN = "8780130430:AAGOqgP9FVCrwCLg4H3uTPNTif5h8Zt_PvM"
+import os
+
+# Telegram Bot Token — Railway env variable অথবা directly দাও
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8780130430:AAGOqgP9FVCrwCLg4H3uTPNTif5h8Zt_PvM")
 
 # তোমার Telegram Channel ID বা username
-# Example: "@MyChannel" অথবা "-1001234567890"
-CHANNEL_ID = "@FirojBotStore"
+CHANNEL_ID = os.environ.get("CHANNEL_ID", "@FirojBotStore")
 
 # ===== তোমার Products =====
 PRODUCTS = [
